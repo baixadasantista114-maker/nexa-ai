@@ -1,0 +1,25 @@
+NEXA AI — PACOTE COM BACKEND GROQ PARA NETLIFY
+
+IMPORTANTE
+- A chave Groq NÃO deve ser colocada em index.html, style.css ou script.js.
+- Configure a chave somente como variável de ambiente no Netlify:
+  Nome: GROQ_API_KEY
+  Valor: (cole sua chave Groq, sem aspas)
+- Nunca envie a chave por WhatsApp, chat ou prints.
+
+ESTE PACOTE
+- Mantém a interface existente do NEXA AI.
+- Inclui uma Netlify Function em netlify/functions/ai.mjs.
+- A função chama a API oficial da Groq pelo servidor e devolve o texto ao navegador.
+- Modelo configurado: llama-3.3-70b-versatile.
+
+ATENÇÃO SOBRE PUBLICAÇÃO
+Este pacote precisa ser publicado por um fluxo de deploy do Netlify que processe Netlify Functions (por exemplo, repositório Git conectado ao Netlify ou deploy usando Netlify CLI). Um upload manual simples de arquivos estáticos/ZIP pode publicar apenas a página e NÃO ativar a função.
+
+PASSOS DEPOIS DE CONFIGURAR O DEPLOY
+1. No painel Netlify, abra Site configuration / Environment variables.
+2. Adicione GROQ_API_KEY com o valor da sua chave.
+3. Faça um novo deploy para aplicar a variável.
+4. Teste o chat do NEXA AI.
+
+A disponibilidade e os limites gratuitos dependem das regras atuais da Groq e podem mudar. O uso pode falhar quando os limites forem atingidos.
